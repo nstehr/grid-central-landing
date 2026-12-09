@@ -7,6 +7,24 @@ include_in_header: true
 
 
 ### `Latest`
+# **Version 1.1**
+A redesigned Grid Central, now with drivers.
+
+- A new home screen with the next race up front, the full schedule, and standings with the gap to the leader
+- Race details with start times at the track and in your time zone, and shareable race cards
+- Widgets show live race progress, and there are new Lock Screen widgets
+- Line-ups for every car in WEC and IMSA, from 2024 through the 2027 entries announced so far
+- Driver profiles with nationality, teammates and race-by-race results across seasons and both series
+- Follow your favourite drivers. The home screen shows their next race or latest result, and a star marks them in results and line-ups
+- Search drivers by name, team or car number
+- Race results now show who drove each car
+
+# **Version 1.0.4**
+Updated the app for the 2026 season.
+
+# **Version 1.0.3**
+Fixed incorrect team listings.
+
 # **Version 1.0.2**
 Added the ability to schedule reminders for your favourite races. Once you set a reminder, you'll be reminded at the start of race week
 and an hour before the green flag.
