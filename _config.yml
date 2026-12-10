@@ -36,6 +36,10 @@ mastodon_link                             :
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
+  - title                                 : Endurance Racing 101
+    description                           : New to the sport? A short, illustrated guide to classes, Hypercars, Balance of Performance, driver ratings and safety cars.
+    fontawesome_icon_name                 : flag-checkered
+
   - title                                 : Race Schedule
     description                           : The full WEC and IMSA calendars, with the next race up front and start times at the track and in your time zone.
     fontawesome_icon_name                 : flag-checkered

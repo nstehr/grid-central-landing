@@ -7,6 +7,13 @@ include_in_header: true
 
 
 ### `Latest`
+# **Version 1.2**
+New to endurance racing? Start here.
+
+- Endurance Racing 101: a short, illustrated guide to the sport, from the home screen or the Season menu
+- Why several classes share the track, the two kinds of Hypercar, Balance of Performance, driver ratings, safety cars and how to read the results
+- Interactive diagrams drawn after real race cars, with each class in its series' own colours
+
 # **Version 1.1**
 A redesigned Grid Central, now with drivers.
 
