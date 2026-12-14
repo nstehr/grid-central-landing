@@ -27,6 +27,7 @@ email_address                             : nstehr@gmail.com
 facebook_username                         :                                           
 instagram_username                        : laserdeathstehr
 twitter_username                          : laserdeathstehr
+races_url                                 : https://races.gridcentral.app
 github_username                           : 
 youtube_username                          :
 mastodon_link                             : 
@@ -45,7 +46,7 @@ features                                  :
     fontawesome_icon_name                 : flag-checkered
 
   - title                                 : Race Results
-    description                           : Results after the checkered flag, with the drivers in every car.
+    description                           : Results after the checkered flag, with each class's podium and the drivers in every car.
     fontawesome_icon_name                 : flag-checkered
 
   - title                                 : Drivers
@@ -61,7 +62,7 @@ features                                  :
     fontawesome_icon_name                 : flag-checkered
 
   - title                                 : Team Listings
-    description                           : Every team and car racing this season, with their line-ups.
+    description                           : Every team and car racing this season, with their line-ups and a drawing of each car.
     fontawesome_icon_name                 : flag-checkered
 
   - title                                 : Widgets

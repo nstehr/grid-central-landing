@@ -7,6 +7,15 @@ include_in_header: true
 
 
 ### `Latest`
+# **Version 1.3**
+Every car on the grid, drawn.
+
+- Every team's car is drawn from the real thing, with its number painted on in the class colour, at the top of the team's line-up
+- Finished races show each class's podium: the top three drive in and pull up in order, with their drivers. Tap to watch it again
+- Car numbers appear as they're painted, so Aston Martin's #007 no longer reads as Toyota's #7
+- The next race shows which of the drivers you follow are entered, and race details lists them with their car and, after the race, their class finish
+- Shared race and standings cards come with a link to the same page on [races.gridcentral.app](https://races.gridcentral.app), and those links open in the app
+
 # **Version 1.2**
 New to endurance racing? Start here.
 

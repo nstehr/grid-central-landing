@@ -24,6 +24,9 @@
 				<li><a href="{{ page.url | relative_url }}" target="_self">{{ page.title }}</a></li>
 				{% endif %}
 			{% endfor %}
+			{% if site.races_url %}
+				<li><a href="{{ site.races_url }}">Races</a></li>
+			{% endif %}
 			{% if site.presskit_download_link %}
 				<li><a href="{{ site.presskit_download_link }}">Press Kit</a></li>
 			{% endif %}
