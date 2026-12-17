@@ -1,0 +1,9 @@
+<header class="site">
+	<div class="inner">
+		<a class="wordmark" href="{{ '/' | relative_url }}"><img src="{{ site.app_icon | relative_url }}" width="28" height="28" alt="">Grid Central</a>
+		<nav aria-label="Site">
+			<a href="{{ site.races_url }}">Races</a>
+			<a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>What's New</a>
+		</nav>
+	</div>
+</header>

@@ -1,0 +1,121 @@
+/* gridcentral.app: the same visual system as races.gridcentral.app. Charcoal and white like the
+   app; colour comes only from the class number panels. Barlow, self-hosted (assets/fonts/OFL.txt).
+   Flat: no gradients, shadows, glass or rounded cards. Nothing animates. */
+
+@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap; src: url(fonts/barlow-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-display: swap; src: url(fonts/barlow-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 600; font-display: swap; src: url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 700; font-display: swap; src: url(fonts/barlow-semi-condensed-latin-700-normal.woff2) format("woff2"); }
+
+:root {
+  --ink: #141416;
+  --muted: #5c5f66;
+  --rule: #e4e4e8;
+  --rule-strong: #b9bac0;
+  --charcoal: #1c1c1e;
+  --charcoal-2: #2c2c2e;
+  --on-dark-muted: #a1a1a8;
+  --text: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --display: "Barlow Semi Condensed", "Barlow", "Arial Narrow", var(--text);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: #fff; font: 17px/1.55 var(--text); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; }
+
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; text-decoration-color: var(--rule-strong); }
+a:hover { text-decoration-color: currentColor; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.1; margin: 0 0 0.75rem; }
+h1 { font-size: 3.25rem; }
+h2 { font-size: 2rem; }
+
+.inner { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header, as on the races site. */
+header.site { background: var(--charcoal); color: #fff; border-bottom: 1px solid var(--charcoal-2); }
+header.site .inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.5rem; }
+.wordmark { display: flex; align-items: center; gap: 0.6rem; font: 700 1.375rem/1 var(--display); text-decoration: none; }
+.wordmark img { border-radius: 22%; }
+header.site nav { display: flex; gap: 1.25rem; font: 600 1rem/1 var(--display); }
+header.site nav a { text-decoration: none; color: var(--on-dark-muted); }
+header.site nav a:hover, header.site nav a[aria-current] { color: #fff; }
+
+/* Charcoal bands: the hero and the closing call. */
+.band { background: var(--charcoal); color: #fff; }
+.band .lede { color: var(--on-dark-muted); }
+.band a { text-decoration-color: #636366; }
+.band a:hover { text-decoration-color: currentColor; }
+
+.hero .inner { display: grid; grid-template-columns: 1fr 17rem; gap: 3rem; align-items: center; padding-top: 3.5rem; }
+.hero h1 { max-width: 14ch; }
+.lede { font-size: 1.1875rem; color: var(--muted); max-width: 36rem; margin: 0 0 1.5rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin: 0; }
+.actions .store img { display: block; height: 50px; width: auto; }
+.actions .web { font-weight: 600; }
+/* the hero phone sits on the band's bottom edge */
+.hero-phone { align-self: end; margin-bottom: -1px; }
+.hero-phone img { border-bottom-left-radius: 0; border-bottom-right-radius: 0; border-bottom: 0; aspect-ratio: 506 / 760; object-fit: cover; object-position: top; }
+
+/* Phone screenshots: the screen itself, with a hairline edge. No device frame, no shadow. */
+.phone { margin: 0; }
+.phone img { display: block; width: 100%; border: 1px solid var(--rule-strong); border-radius: 1.75rem; background: #fff; }
+.band .phone img { border-color: #48484a; }
+
+/* One car per class, under the hero. */
+.classes { border-bottom: 1px solid var(--rule); }
+.classes ul { list-style: none; margin: 0; padding: 2rem 0 1.75rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.classes li { display: flex; flex-direction: column; gap: 0.6rem; font: 600 1rem/1 var(--display); }
+.classes li img { width: 100%; max-width: 12rem; }
+.classes li .chip { margin-right: 0.4rem; vertical-align: 0.1em; }
+
+.chip {
+  display: inline-block; color: #fff; font: 700 0.75rem/1 var(--display); padding: 0.25em 0.4em 0.2em; white-space: nowrap;
+  clip-path: polygon(0.22em 0, calc(100% - 0.22em) 0, 100% 0.22em, 100% calc(100% - 0.22em), calc(100% - 0.22em) 100%, 0.22em 100%, 0 calc(100% - 0.22em), 0 0.22em);
+}
+.c-red { background: #db2129; }
+.c-blue { background: #1c6be6; }
+.c-green { background: #21a354; }
+.c-black { background: #0a0a0a; }
+
+/* Features: text beside the screenshots, alternating sides, divided by hairlines. */
+.feature { border-bottom: 1px solid var(--rule); }
+.feature .inner { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding-top: 4rem; padding-bottom: 4rem; }
+.feature.flip .text { order: 2; }
+.feature .text p { color: var(--muted); max-width: 32rem; }
+.feature .text p a { color: var(--ink); font-weight: 600; }
+.facts { margin: 0; padding: 0; list-style: none; max-width: 32rem; }
+.facts li { padding: 0.6rem 0; border-top: 1px solid var(--rule); color: var(--muted); }
+.facts li:last-child { border-bottom: 1px solid var(--rule); }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 30rem; justify-self: center; width: 100%; }
+.shots.one { grid-template-columns: minmax(0, 15rem); justify-content: center; }
+
+.closing .inner { padding-top: 3.5rem; padding-bottom: 3.5rem; text-align: center; }
+.closing .lede { margin-left: auto; margin-right: auto; }
+.closing .actions { justify-content: center; }
+
+footer.site { color: var(--muted); font-size: 0.875rem; padding: 1.75rem 0 2.5rem; }
+footer.site p { margin: 0 0 0.6rem; }
+footer.site .links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+footer.site .fine { font-size: 0.8125rem; max-width: 44rem; }
+
+/* What's New and Privacy Policy. */
+article.page { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 1rem; }
+article.page h1 { font-size: 2.25rem; margin-top: 2rem; }
+article.page h2 { font-size: 1.5rem; margin-top: 2rem; }
+article.page h3 { font-size: 1.125rem; margin-top: 2rem; color: var(--muted); }
+article.page h3 code { font: inherit; }
+article.page hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+article.page li { margin-bottom: 0.35rem; }
+article.page img { border: 1px solid var(--rule-strong); border-radius: 1rem; }
+
+@media (max-width: 52rem) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 1.625rem; }
+  .hero .inner { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
+  .hero-phone { width: 15rem; justify-self: center; }
+  .classes ul { grid-template-columns: repeat(2, 1fr); }
+  .feature .inner { grid-template-columns: 1fr; gap: 2rem; padding-top: 3rem; padding-bottom: 3rem; }
+  .feature.flip .text { order: 0; }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include site-head.html %}
+<body>
+{% include site-header.html %}
+{% assign store = "https://apps.apple.com/app/id" | append: site.ios_app_id %}
+<main>
+	<section class="hero band">
+		<div class="inner">
+			<div class="hero-text">
+				<h1>WEC and IMSA, every class and every car.</h1>
+				<p class="lede">Schedules, entry lists, results and standings for the FIA World Endurance Championship and the IMSA WeatherTech SportsCar Championship, with every car on the grid drawn. Free on iPhone, with no ads and no tracking.</p>
+				<p class="actions">
+					<a class="store" href="{{ store }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="147" height="50" alt="Download on the App Store"></a>
+					<a class="web" href="{{ site.races_url }}">Or browse the races on the web</a>
+				</p>
+			</div>
+			<figure class="phone hero-phone">
+				<img src="{{ '/assets/shots/home.jpg' | relative_url }}" width="506" height="1100" alt="Grid Central's home screen: the next race, the 24 at Daytona, with its circuit, start time and countdown, then the IMSA schedule.">
+			</figure>
+		</div>
+	</section>
+
+	<section class="classes" aria-label="The classes">
+		<div class="inner">
+			<ul>
+				<li><img src="{{ '/assets/cars/ferrari499P.svg' | relative_url }}" width="200" height="58" alt=""><span class="label"><span class="chip c-red">HY</span> Hypercar</span></li>
+				<li><img src="{{ '/assets/cars/porsche963.svg' | relative_url }}" width="200" height="62" alt=""><span class="label"><span class="chip c-black">GTP</span> GTP</span></li>
+				<li><img src="{{ '/assets/cars/oreca07.svg' | relative_url }}" width="200" height="54" alt=""><span class="label"><span class="chip c-blue">P2</span> LMP2</span></li>
+				<li><img src="{{ '/assets/cars/mercedesAMG.svg' | relative_url }}" width="200" height="60" alt=""><span class="label"><span class="chip c-green">GT3</span> LMGT3 and GTD</span></li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="feature">
+		<div class="inner">
+			<div class="text">
+				<h2>Every car on the grid, drawn</h2>
+				<p>Each car is drawn from photos of the real one, in its own number and class colours, so you can match what you see on TV to the entry list. Every car has its line-up, and after the flag each class podium appears with its cars.</p>
+				<p><a href="{{ site.races_url }}/imsa/2027/daytona">See the Rolex 24 entry list</a></p>
+			</div>
+			<div class="shots">
+				<figure class="phone"><img src="{{ '/assets/shots/lineup.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="The Cadillac Wayne Taylor Racing line-up: a drawing of the Cadillac V-Series.R and the drivers of the #10 and #40."></figure>
+				<figure class="phone"><img src="{{ '/assets/shots/podium.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="The 2026 24 Hours of Le Mans Hypercar podium, with a drawing of each car."></figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="feature flip">
+		<div class="inner">
+			<div class="text">
+				<h2>New to sports cars? Start with Endurance Racing 101</h2>
+				<p>Several classes on one track, each with its own winner. Endurance Racing 101 is a short illustrated guide to how it works: the classes, the two kinds of top prototype, Balance of Performance, driver ratings, sharing the car, safety cars and how to read the results.</p>
+				<p>Written for anyone arriving from Formula 1, with diagrams you can play with.</p>
+				<p><a href="{{ site.races_url }}/imsa/guide">Read it on the web</a></p>
+			</div>
+			<div class="shots">
+				<figure class="phone"><img src="{{ '/assets/shots/guide-track.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="Endurance Racing 101, page 1: four classes of car on one circuit."></figure>
+				<figure class="phone"><img src="{{ '/assets/shots/guide-classes.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="Endurance Racing 101, page 2: the four IMSA classes with a drawing of a car in each."></figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="feature">
+		<div class="inner">
+			<div class="text">
+				<h2>Never miss a race</h2>
+				<ul class="facts">
+					<li>Start times at the track and in your time zone</li>
+					<li>Add a race to your calendar, or get a reminder in race week and on race day</li>
+					<li>Home Screen and Lock Screen widgets that count down to the next race and show its progress while it runs</li>
+				</ul>
+			</div>
+			<div class="shots one">
+				<figure class="phone"><img src="{{ '/assets/shots/race.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="The 24 at Daytona race page: circuit map, start time, days to go, Add to Calendar and Remind Me, and last year's class winners."></figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="feature flip">
+		<div class="inner">
+			<div class="text">
+				<h2>Follow the whole season</h2>
+				<ul class="facts">
+					<li>Team and manufacturer standings for every class, with points race by race</li>
+					<li>Results with the drivers in every car</li>
+					<li>Driver profiles across seasons and both series</li>
+					<li>Follow drivers to see their next race or latest result first</li>
+				</ul>
+			</div>
+			<div class="shots one">
+				<figure class="phone"><img src="{{ '/assets/shots/standings.jpg' | relative_url }}" width="506" height="1100" loading="lazy" alt="Standings for the FIA Endurance Trophy for LMGT3 Teams, with a chart of points after each round."></figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="closing band">
+		<div class="inner">
+			<h2>Free on iPhone</h2>
+			<p class="lede">No ads, no tracking and no account.</p>
+			<p class="actions">
+				<a class="store" href="{{ store }}"><img src="{{ '/assets/appstore.png' | relative_url }}" width="147" height="50" alt="Download on the App Store"></a>
+			</p>
+		</div>
+	</section>
+</main>
+{% include site-footer.html %}
+</body>
+</html>
