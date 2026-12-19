@@ -32,7 +32,51 @@
 		</div>
 	</section>
 
-	<section class="feature">
+	<section class="feature taken-apart">
+		<div class="inner">
+			<div class="text">
+				<h2>A race page, taken apart</h2>
+				<p>Every race in both series has a page like this one.</p>
+				<ol class="layers">
+					<li class="l-map"><b>Circuit map</b> The track outline on Apple Maps.</li>
+					<li class="l-start"><b>Start time</b> At the track and in your time zone.</li>
+					<li class="l-podium"><b>Podiums</b> The top three in each class.</li>
+					<li class="l-cars"><b>Cars</b> Each one drawn, with its number in the class colour.</li>
+				</ol>
+			</div>
+			<div class="explode" role="img" aria-label="The 2026 24 Hours of Le Mans page in Grid Central, separated into layers: the circuit map, the start time, the Hypercar podium and the drawings of the three cars.">
+				<div class="ex-screen">
+					<div class="ex-l ex-base">
+						<img src="{{ '/assets/explode/status.jpg' | relative_url }}" width="660" height="93" alt="" style="top:0">
+						<img src="{{ '/assets/explode/home.jpg' | relative_url }}" width="660" height="36" alt="" style="bottom:0">
+					</div>
+					<div class="ex-l ex-map"><img src="{{ '/assets/explode/map.jpg' | relative_url }}" width="660" height="375" loading="lazy" alt="" style="top:6.49%"></div>
+					<div class="ex-l ex-start"><img src="{{ '/assets/explode/start.jpg' | relative_url }}" width="660" height="227" loading="lazy" alt="" style="top:32.64%"></div>
+					<div class="ex-l ex-podium"><img src="{{ '/assets/explode/podium.jpg' | relative_url }}" width="660" height="703" loading="lazy" alt="" style="top:48.47%"></div>
+					<div class="ex-l ex-cars">
+						<img src="{{ '/assets/explode/toyota-7.svg' | relative_url }}" width="100" height="30" alt="" style="left:18.86%;top:59.48%;width:44.24%">
+						<img src="{{ '/assets/explode/bmw-20.svg' | relative_url }}" width="100" height="30" alt="" style="left:19.02%;top:72.45%;width:45.91%">
+						<img src="{{ '/assets/explode/toyota-8.svg' | relative_url }}" width="100" height="30" alt="" style="left:18.86%;top:85.74%;width:44.24%">
+					</div>
+				</div>
+			</div>
+			<script>
+				// Starts flat and comes apart once, when scrolled into view. Without JavaScript,
+				// or with reduced motion, it simply stays apart.
+				(() => {
+					const el = document.currentScript.previousElementSibling;
+					if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+					el.classList.add("is-flat");
+					const io = new IntersectionObserver((es) => {
+						if (es.some((e) => e.isIntersecting)) { el.classList.remove("is-flat"); io.disconnect(); }
+					}, { threshold: 0.5 });
+					io.observe(el);
+				})();
+			</script>
+		</div>
+	</section>
+
+	<section class="feature flip">
 		<div class="inner">
 			<div class="text">
 				<h2>The grid, drawn car by car</h2>
@@ -47,7 +91,7 @@
 		</div>
 	</section>
 
-	<section class="feature flip">
+	<section class="feature">
 		<div class="inner">
 			<div class="text">
 				<h2>New to sports cars? Start with Endurance Racing 101</h2>
@@ -62,7 +106,7 @@
 		</div>
 	</section>
 
-	<section class="feature">
+	<section class="feature flip">
 		<div class="inner">
 			<div class="text">
 				<h2>Start times, reminders and widgets</h2>
@@ -77,7 +121,7 @@
 		</div>
 	</section>
 
-	<section class="feature flip">
+	<section class="feature">
 		<div class="inner">
 			<div class="text">
 				<h2>Standings and drivers</h2>
